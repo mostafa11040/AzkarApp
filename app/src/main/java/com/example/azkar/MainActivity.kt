@@ -28,8 +28,6 @@ class MainActivity : AppCompatActivity() {
         binding.btnMwaed.setOnClickListener {
             addlink(salah)
         }
-
-
     }
 
     private fun addlink(fragment: Fragment) {
