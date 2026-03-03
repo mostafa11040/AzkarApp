@@ -20,7 +20,6 @@ class MainActivity : AppCompatActivity() {
         
         enableEdgeToEdge()
         setContentView(binding.root)
-
         home = HomeActivity()
         salah= Salah_Fragment()
         binding.btnAzkar.setOnClickListener {
