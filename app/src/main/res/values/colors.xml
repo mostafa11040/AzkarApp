@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mainColor">#00BCD4</color>
+    <color name="mainGreen">#0D3B2F</color>
+    <color name="textThemecolor">#A8C5B9</color>
+    <color name="secoundGreenColor">#184D3E</color>
+    <color name="yellowThemeColor">#D4AF37</color>
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/mainGreen"
+    android:padding="12dp"
+    >
+
+   <TextView
+       android:id="@+id/morning"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:text="Good Morning"
+       android:textSize="24sp"
+       android:textColor="@color/white"
+       />
+
+    <TextView
+        android:id="@+id/upon"
+        app:layout_constraintTop_toBottomOf="@id/morning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="May peace be upon you"
+        android:textSize="16sp"
+        android:textColor="@color/white"
+        />
+    <TextView
+        android:id="@+id/time"
+        android:paddingTop="60dp"
+        app:layout_constraintTop_toBottomOf="@id/upon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Prayer Times"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        />
+
+    <Button
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:backgroundTint="@color/yellowThemeColor"
+        android:text="Start Daily Prayers"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/time"
+        tools:layout_editor_absoluteX="12dp">
+
+        <include
+            android:id="@+id/fajrCard"
+            layout="@layout/salah_card" />
+
+        <include
+            android:id="@+id/zuhrCard"
+            layout="@layout/salah_card" />
+
+        <include
+            android:id="@+id/asrCard"
+            layout="@layout/salah_card" />
+
+        <include
+            android:id="@+id/maghribCard"
+            layout="@layout/salah_card" />
+
+        <include
+            android:id="@+id/ishaCard"
+            layout="@layout/salah_card" />
+    </LinearLayout>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
