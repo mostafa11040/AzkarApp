@@ -8,21 +8,23 @@
     android:padding="12dp"
     >
 
-   <TextView
-       android:id="@+id/morning"
-       android:layout_width="wrap_content"
-       android:layout_height="wrap_content"
-       android:text="Good Morning"
-       android:textSize="24sp"
-       android:textColor="@color/white"
-       />
+    <TextView
+        android:id="@+id/morning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/good_morning"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
         android:id="@+id/upon"
         app:layout_constraintTop_toBottomOf="@id/morning"
+        app:layout_constraintStart_toStartOf="parent"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="May peace be upon you"
+        android:text="@string/may_peace_be_upon_you"
         android:textSize="16sp"
         android:textColor="@color/white"
         />
@@ -30,9 +32,10 @@
         android:id="@+id/time"
         android:paddingTop="60dp"
         app:layout_constraintTop_toBottomOf="@id/upon"
+        app:layout_constraintStart_toStartOf="parent"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Prayer Times"
+        android:text="@string/prayer_times"
         android:textSize="20sp"
         android:textColor="@color/white"
         />
@@ -41,7 +44,7 @@
         android:layout_marginStart="30dp"
         android:layout_marginEnd="30dp"
         android:backgroundTint="@color/yellowThemeColor"
-        android:text="Start Daily Prayers"
+        android:text="@string/start_daily_prayers"
         android:layout_width="match_parent"
         android:layout_height="55dp"
         android:layout_marginTop="24dp"
@@ -77,9 +80,7 @@
         <include
             android:id="@+id/ishaCard"
             layout="@layout/salah_card" />
+
+
     </LinearLayout>
-
-
-
-
 </androidx.constraintlayout.widget.ConstraintLayout>

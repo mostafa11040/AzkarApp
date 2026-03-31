@@ -1,4 +1,4 @@
-package com.example.azkar
+package com.example.azkar.presintaion
 
 
 import android.view.LayoutInflater
@@ -6,8 +6,13 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.example.azkar.R
+import com.example.azkarapp.domain.model.Azkar
 
-class Azkar_Adapter(val list :List<String>) : RecyclerView.Adapter<Azkar_Adapter.AzkarViewHolder>() {
+
+class AzkarAdapter(private val list: List<Azkar>) : RecyclerView.Adapter<AzkarAdapter.AzkarViewHolder>() {
+
+
     override fun onCreateViewHolder(
         parent: ViewGroup,
         viewType: Int
@@ -20,13 +25,19 @@ class Azkar_Adapter(val list :List<String>) : RecyclerView.Adapter<Azkar_Adapter
         holder: AzkarViewHolder,
         position: Int
     ) {
-        holder.textView.text = list[position]
+        val item = list[position]
+        holder.txtZekr.text = item.zekr
+        holder.txtFadl.text = item.bless
+        holder.txtRepeat.text = item.repeat.toString()
     }
 
     override fun getItemCount()=list.size
 
+
     class AzkarViewHolder(view: View): RecyclerView.ViewHolder(view){
-        val textView: TextView = view.findViewById(android.R.id.text1)
+        val txtZekr: TextView = view.findViewById(R.id.txtZekr)
+        val txtFadl: TextView = view.findViewById(R.id.txtFadl)
+        val txtRepeat: TextView = view.findViewById(R.id.txtRepeat)
     }
 
 }

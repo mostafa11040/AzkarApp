@@ -9,7 +9,7 @@
     tools:listitem="@layout/activity_item"
     app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
     android:orientation="vertical"
-    tools:context=".HomeActivity"
+    tools:context=".presintaion.HomeFragment"
     >
 
 

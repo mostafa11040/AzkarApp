@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">Azkar</string>
+    <string name="app_name" translatable="false">Azkar</string>
+
+    <string name="fajr">Fajr</string>
+    <string name="dhuhr">Dhuhr</string>
+    <string name="asr">Asr</string>
+    <string name="maghrib">Maghrib</string>
+    <string name="isha">Isha</string>
+    <string name="good_morning">Good Morning</string>
+    <string name="may_peace_be_upon_you">May peace be upon you</string>
+    <string name="prayer_times">Prayer Times</string>
+    <string name="start_daily_prayers">Start Daily Prayers</string>
+    <string name="azkar_elsabah">Azkar ELsabah</string>
+    <string name="moaqet_elsalah">Moaqet Elsalah</string>
+
 </resources>

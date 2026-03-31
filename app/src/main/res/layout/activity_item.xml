@@ -3,21 +3,58 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:id="@+id/itemviewId"
-    android:layout_height="100dp"
-    android:layout_margin="20dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
     >
-    <TextView
-        android:gravity="center"
-        android:textColor="@color/white"
-        android:background="@color/secoundGreenColor"
-        android:id="@android:id/text1"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_gravity="center"
-        android:textSize="16sp"
-        android:text="azkar"
-        />
+        android:background="@color/mainGreen"
+        android:orientation="vertical"
+        android:padding="10dp"
+        >
 
+
+        <TextView
+
+            android:layout_gravity="right"
+            android:textColor="@color/white"
+            android:background="@color/secoundGreenColor"
+            android:id="@+id/txtZekr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:textSize="16sp"
+            android:text="azkar"
+            />
+
+        <TextView
+            android:layout_margin="10dp"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:background="@color/secoundGreenColor"
+            android:id="@+id/txtFadl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:textSize="16sp"
+            android:text="fadl"
+            />
+        <TextView
+            android:id="@+id/txtRepeat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2"
+            android:textColor="@color/white"
+            android:textSize="25sp"
+            android:layout_gravity="center"
+
+            />
+
+
+
+
+    </LinearLayout>
 
 
 
